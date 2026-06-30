@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: kubernetes-goat
+  description: Seeded component for asset inventory testing
+  annotations:
+    github.com/project-slug: TestMote/kubernetes-goat
+  tags:
+    - docker
+    - tier-2
+spec:
+  type: service
+  lifecycle: production
+  owner: platform
+  system: testmote-platform
